@@ -1,0 +1,35 @@
+# FitVerse.ai - Complete Project Requirements
+# Install all dependencies: pip install -r requirements.txt
+
+# ============================================
+# Backend Dependencies (Fitness API)
+# ============================================
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+sqlalchemy>=2.0.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.6
+
+# ============================================
+# Frontend Dependencies (Streamlit Apps)
+# ============================================
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.17.0
+requests>=2.31.0
+
+# ============================================
+# NutriScan AI Dependencies
+# ============================================
+google-genai>=0.2.0
+pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# ============================================
+# Optional: Development Tools
+# ============================================
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
